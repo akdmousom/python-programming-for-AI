@@ -13,3 +13,14 @@ Variables can store data of different types, and different types can do differen
 
 '''
 
+print("\nProgram Start Here")
+print("____________________\n")
+
+uName =input("Enter Your Name: ")
+uAge = input("Enter Your Age: ")
+uAddress = input("Enter Your Address: ")
+uPhone = input("Enter Your Phone: ")
+
+print(uName, uAddress, uPhone, uAge)
+
+
