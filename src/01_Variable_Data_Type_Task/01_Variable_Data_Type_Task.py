@@ -31,6 +31,6 @@ userInfo = {
 }
 
 print(userInfo)
-print(f"Thank Your{uName}")
+print(f"Thank You {userInfo['userName']} You are {userInfo['userAge']} year's old.")
 
 
