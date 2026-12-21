@@ -21,6 +21,16 @@ uAge = input("Enter Your Age: ")
 uAddress = input("Enter Your Address: ")
 uPhone = input("Enter Your Phone: ")
 
-print(uName, uAddress, uPhone, uAge)
+print(f"\n{uName}, {uAddress}, {uPhone}, {uAge}\n")
+
+userInfo = {
+    "userName": uName,
+    "userAge": uAge,
+    "userAddress": uAddress,
+    "userPhone": uPhone,
+}
+
+print(userInfo)
+print(f"Thank Your{uName}")
 
 
